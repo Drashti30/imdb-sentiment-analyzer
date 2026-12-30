@@ -1,4 +1,7 @@
-huggingface_hub==0.25.2
-gradio
-nltk
-scikit-learn
+gradio>=6.5.1,<7
+scikit-learn>=1.8,<2
+numpy>=2.2,<3
+pandas>=2.2,<3
+httpx>=0.28,<1
+duckdb>=1.2,<2
+plotly>=6,<7
